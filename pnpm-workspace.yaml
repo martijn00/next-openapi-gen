@@ -45,9 +45,7 @@ catalog:
   turbo: ^2.11.13
   typescript: 7.0.2
   vitest: ^4.1.12
-  # Hold 4.4.x: zod 4.5+ toJSONSchema emits `type: [..]` unions (invalid in OpenAPI 3.0) and drops
-  # startsWith/includes patterns, which changes what the bundled runtime exporter generates.
-  zod: ~4.4.3
+  zod: ^4.6.7
   cross-spawn: ^8.0.0
 
 catalogMode: strict
