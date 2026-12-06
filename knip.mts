@@ -17,7 +17,7 @@ const viteApp: WorkspaceProjectConfig = {
   vite: true,
 };
 
-const config = {
+const config: KnipConfig = {
   ignoreDependencies: [
     "@commitlint/config-conventional",
     "@workspace/oxfmt-config",
@@ -203,6 +203,6 @@ const config = {
       vitest: true,
     },
   },
-} satisfies KnipConfig;
+};
 
 export default config;
