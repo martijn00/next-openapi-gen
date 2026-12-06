@@ -3988,12 +3988,20 @@
             "description": "The profile image"
           },
           "avatar": {
-            "$ref": "#/components/schemas/Image",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Image"
+              }
+            ],
             "description": "The avatar image",
             "nullable": true
           },
           "banner": {
-            "$ref": "#/components/schemas/Image",
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Image"
+              }
+            ],
             "description": "The banner image",
             "nullable": true
           }
@@ -6373,7 +6381,7 @@
           {
             "in": "query",
             "name": "count",
-            "required": true,
+            "required": false,
             "schema": {
               "default": 10,
               "type": "integer",
