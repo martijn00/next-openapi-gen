@@ -17,7 +17,7 @@ catalog:
   "@types/fs-extra": ^11.0.4
   "@types/node": ^26.6.11
   "@types/swagger-ui-react": ^5.18.0
-  "@vitest/coverage-v8": ^4.1.12
+  "@vitest/coverage-v8": ^5.1.2
   autoprefixer: ^10.7.1
   babel-plugin-react-compiler: ^1.0.0
   commander: ^15.1.0
@@ -44,7 +44,7 @@ catalog:
   tsup: ^9.0.0
   turbo: ^2.11.13
   typescript: 7.0.2
-  vitest: ^4.1.12
+  vitest: ^5.1.2
   # Hold 4.4.x: zod 4.5+ toJSONSchema emits `type: [..]` unions (invalid in OpenAPI 3.0) and drops
   # startsWith/includes patterns, which changes what the bundled runtime exporter generates.
   zod: ~4.4.3
