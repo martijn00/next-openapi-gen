@@ -10857,7 +10857,7 @@
           {
             "in": "query",
             "name": "currency",
-            "required": true,
+            "required": false,
             "schema": {
               "type": "string",
               "enum": [
@@ -13904,7 +13904,7 @@
       "post": {
         "operationId": "zodReceivePaymentEvent",
         "summary": "Payment webhook",
-        "description": "Endpoint invoked by the platform when a payment changes state. The request body is a",
+        "description": "Endpoint invoked by the platform when a payment changes state. The request body is a\ndiscriminated union keyed on `type`; callers that cannot inspect the tag should fall back\nto `payment.succeeded` per `@discriminator defaultMapping`.",
         "tags": [
           "Webhooks",
           "Billing",
